@@ -119,7 +119,7 @@ CMAKE_INSTALL_PREFIX:PATH=C:/Program Files (x86)/DesignPatterns
 CMAKE_LINKER:FILEPATH=C:/Program Files/JetBrains/CLion 2023.3/bin/mingw/bin/ld.exe
 
 //make program
-CMAKE_MAKE_PROGRAM:FILEPATH=C:/Program Files/JetBrains/CLion 2023.3/bin/ninja/win/x64/ninja.exe
+CMAKE_MAKE_PROGRAM:FILEPATH=C:/PROGRA~1/JETBRA~1/CLION2~1.3/bin/ninja/win/x64/ninja.exe
 
 //Flags used by the linker during the creation of modules during
 // all build types.
@@ -250,6 +250,15 @@ DesignPatterns_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
 DesignPatterns_SOURCE_DIR:STATIC=C:/Users/FrozenSynapse/CLionProjects/DesignPatterns
+
+//Value Computed by CMake
+Project_BINARY_DIR:STATIC=C:/Users/FrozenSynapse/CLionProjects/DesignPatterns/cmake-build-debug
+
+//Value Computed by CMake
+Project_IS_TOP_LEVEL:STATIC=ON
+
+//Value Computed by CMake
+Project_SOURCE_DIR:STATIC=C:/Users/FrozenSynapse/CLionProjects/DesignPatterns
 
 
 ########################

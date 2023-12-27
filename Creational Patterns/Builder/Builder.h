@@ -1,0 +1,8 @@
+//
+// Created by FrozenSynapse on 12/28/2023.
+//
+
+#ifndef DESIGNPATTERNS_BUILDER_H
+#define DESIGNPATTERNS_BUILDER_H
+
+#endif //DESIGNPATTERNS_BUILDER_H

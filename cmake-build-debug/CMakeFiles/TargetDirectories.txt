@@ -1,3 +1,7 @@
 C:/Users/FrozenSynapse/CLionProjects/DesignPatterns/cmake-build-debug/CMakeFiles/DesignPatterns.dir
+C:/Users/FrozenSynapse/CLionProjects/DesignPatterns/cmake-build-debug/CMakeFiles/Builder.dir
+C:/Users/FrozenSynapse/CLionProjects/DesignPatterns/cmake-build-debug/CMakeFiles/Bridge.dir
+C:/Users/FrozenSynapse/CLionProjects/DesignPatterns/cmake-build-debug/CMakeFiles/Blackboard.dir
+C:/Users/FrozenSynapse/CLionProjects/DesignPatterns/cmake-build-debug/CMakeFiles/ActiveObject.dir
 C:/Users/FrozenSynapse/CLionProjects/DesignPatterns/cmake-build-debug/CMakeFiles/edit_cache.dir
 C:/Users/FrozenSynapse/CLionProjects/DesignPatterns/cmake-build-debug/CMakeFiles/rebuild_cache.dir
