@@ -1,0 +1,96 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.27"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "DesignPatterns",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ActiveObject::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ActiveObject-Debug-5b008c6d4cb77e0d7160.json",
+					"name" : "ActiveObject",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Blackboard::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Blackboard-Debug-8e22622525d2fe71fb4b.json",
+					"name" : "Blackboard",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Bridge::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Bridge-Debug-72bd223cbc95e619b986.json",
+					"name" : "Bridge",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Builder::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Builder-Debug-01c281eaba016b9929c0.json",
+					"name" : "Builder",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DesignPatterns::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DesignPatterns-Debug-ab67a50e3c06457804ed.json",
+					"name" : "DesignPatterns",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/FrozenSynapse/CLionProjects/DesignPatterns/cmake-build-debug",
+		"source" : "C:/Users/FrozenSynapse/CLionProjects/DesignPatterns"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

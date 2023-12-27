@@ -1,0 +1,5 @@
+# ninja log v5
+3	1233	7254188798832274	build.ninja	677759a8afa35a35
+2	898	7254188798832274	build.ninja	677759a8afa35a35
+1	539	7254188810730903	CMakeFiles/DesignPatterns.dir/main.cpp.obj	a9e2cec315a30c8f
+541	1520	7254188820434757	DesignPatterns.exe	bdc0303f5bf49d7e
